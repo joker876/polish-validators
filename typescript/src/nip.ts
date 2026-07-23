@@ -1,6 +1,6 @@
 import { removeDashesAndWhitespace } from './_utils';
 
-const NIP_REGEX = /^\d{10,13}$/;
+const NIP_REGEX = /^\d{10}$/;
 const NIP_REGEX_ALL_ZEROES = /^0+$/;
 const NIP_WEIGHTS = [6, 5, 7, 2, 3, 4, 5, 6, 7];
 
