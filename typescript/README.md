@@ -4,6 +4,8 @@ This npm package provides a series of validation functions to check the validity
 
 **Note:** All functions that check validity also have their counterparts that check invalidity. For example, both `isPeselValid` and `isPeselInvalid` are available.
 
+See also [`ngx-polish-validators`](https://www.npmjs.com/package/ngx-polish-validators) - Angular wrapper for `polish-validators`.
+
 ## Highlights
 
 - Supports TypeScript!
@@ -272,3 +274,7 @@ Determines the region name associated with an ISBN based on its prefix. Region n
 - **Parameters**:
   - `isbn`: The ISBN as a string.
 - **Returns**: The region name as a string, or `null` if not recognized.
+
+## See Also
+
+- [`ngx-polish-validators`](https://www.npmjs.com/package/ngx-polish-validators) - Angular wrapper for `polish-validators`.

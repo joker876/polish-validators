@@ -2031,16 +2031,7 @@ const BANK_NAME_TREE: BankNameTreeData = {
 
 export class BankNameTree {
   static existsCode(code: string): boolean {
-    return (
-      'number' ===
-      typeof code
-        .split('')
-        // for every digit
-        // traverse the tree up one level
-        // if a number is hit return it
-        // if an object is hit traverse further into it
-        .reduce((obj, digit) => (typeof obj === 'number' ? obj : obj[digit]), BANK_NAME_TREE as BankNameTreeNode)
-    );
+    return this.getIndex(code) !== null;
   }
 
   static getIndex(code: string): number | null {
