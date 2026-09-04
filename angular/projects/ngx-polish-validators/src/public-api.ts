@@ -11,3 +11,5 @@ export * from './lib/pesel-birthdate.pipe';
 export * from './lib/pesel-sex.pipe';
 export * from './lib/validators';
 
+export { CreditCardType, KsefErrorReason, KsefVersion, NipFormat, PeselSex } from 'polish-validators';
+

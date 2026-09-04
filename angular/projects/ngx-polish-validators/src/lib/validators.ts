@@ -9,7 +9,8 @@ import {
   isNipValid,
   isPeselValid,
   isPostalCodeValid,
-  isRegonValid
+  isRegonValid,
+  validateKsefInvoiceNumber
 } from 'polish-validators';
 
 export class PolishValidators {
@@ -58,4 +59,16 @@ export class PolishValidators {
     !control.value || isPostalCodeValid(control.value) ? {} : { postalCode: true };
 
   static regon: ValidatorFn = control => (!control.value || isRegonValid(control.value) ? {} : { regon: true });
+
+  static ksefInvoiceNumber: ValidatorFn = control => {
+    const v = control.value;
+    if (!v) return {};
+    
+    const result = validateKsefInvoiceNumber(v);
+    if (result.isValid) {
+      return {};
+    } else {
+      return { ksefInvoiceNumber: result.reason };
+    }
+  };
 }
